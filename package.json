@@ -1,0 +1,1 @@
+{"description":"One-line alarm clock review entry for make.fun","license":"MIT","name":"alarm-clock-review-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
